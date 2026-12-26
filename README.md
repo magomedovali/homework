@@ -72,7 +72,7 @@
 
     </li>
   </ul>
-  <ul>
+ <!-- <ul>
     <li>
      <img src="https://github.com/magomedovali/prodyct-card-2/blob/main/photo%205.jpg" alt="Подарочный набор №5">
      <span>для нормальной кожи</span> 
@@ -87,6 +87,6 @@
      <b>Цена</b>
      <span>7 520 ₽</span>
     </li>
-  </ul>
+  </ul> -->
 </body>
 </html>
